@@ -27,7 +27,14 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <header className="bg-amber-400 p-1 text-2xl text-black">
+          Next JS 16 Demo
+        </header>
+
         {children}
+        <footer className="fixed bottom-0 bg-green-500 text-black text-3xl p-1">
+          footer
+        </footer>
       </body>
     </html>
   );
